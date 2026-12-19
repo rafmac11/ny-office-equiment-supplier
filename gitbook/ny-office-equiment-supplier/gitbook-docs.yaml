@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: "JR Copier US"
+  structure:
+    - type: space
+      key: trellis
+      title: "JR Copier US"
+      path: guides
+      default: true
+      content:
+        directory: ./
